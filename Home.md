@@ -31,8 +31,8 @@
 
 <span id="perpose"></span>
 
-
-#1、目的 
+#perpose
+# 1、目的 
 
 
 统一规范XCode编辑环境下Objective-C及Swift的编码风格和标准
